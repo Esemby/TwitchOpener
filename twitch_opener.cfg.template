@@ -1,0 +1,5 @@
+GMAIL_USER="your.email@gmail.com"
+GMAIL_APP_PASSWORD="your-16-character-app-password"
+GMAIL_LABEL="Games/Twitch/AutoOpen"
+MARK_AS_READ=true
+BROWSER_CMD="librewolf"
